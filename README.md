@@ -1,11 +1,12 @@
-# Chrome Extension with TypeScript, React, and Tailwind CSS
 
-This project is a Chrome extension built using TypeScript, React, and Tailwind CSS. It serves as a boilerplate for creating lightweight and efficient Chrome extensions.
+# WebCinema — Cinematic Website Walkthrough Extension
+
+WebCinema is a browser extension that lets you create immersive, cinematic walkthroughs of any website. Designed for web agencies and content creators, it enables you to record dynamic promotional videos by simulating 3D camera movements, zooms, and scrolls across web pages.
 
 ## Project Structure
 
 ```
-chrome-extension-ts-react
+ext-webcinema
 ├── src
 │   ├── background
 │   │   └── index.ts
@@ -32,44 +33,47 @@ chrome-extension-ts-react
 └── README.md
 ```
 
-## Getting Started
-
-1. **Clone the repository:**
-
-   ```bash
-   git clone <repository-url>
-   cd chrome-extension-ts-react
-   ```
-
-2. **Install dependencies:**
-
-   ```bash
-   npm install
-   ```
-
-3. **Build the project:**
-
-   ```bash
-   npm run build
-   ```
-
-4. **Load the extension in Chrome:**
-   - Open Chrome and navigate to `chrome://extensions/`.
-   - Enable "Developer mode".
-   - Click "Load unpacked" and select the `public` directory of the project.
 
 ## Features
 
-- **Background Script:** Handles background tasks and event listeners.
-- **Content Script:** Injects React components into web pages.
-- **Popup UI:** A user-friendly interface for the extension using React and Tailwind CSS.
-- **Utility Functions:** Shared utility functions for various tasks.
+- Cinematic navigation: smooth scroll, zoom, and 3D camera effects on any website
+- Scenario editor: create, order, and preview shots (scroll, zoom, focus, angle, etc.)
+- Real-time preview and playback controls
+- Hide UI for clean video capture
+- (Planned) Integration with video capture tools or export instructions
+
+## Getting Started
+
+1. **Clone the repository:**
+   ```bash
+   git clone <repository-url>
+   cd ext-webcinema
+   ```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+3. **Build the project:**
+   ```bash
+   npm run build
+   ```
+4. **Load the extension in your browser:**
+   - Open your browser’s extensions page (e.g., `chrome://extensions/` for Chrome).
+   - Enable "Developer mode".
+   - Click "Load unpacked" and select the `public` directory.
+
+## Usage
+
+1. Open the extension on the website you want to record.
+2. Create a scenario by adding shots (scroll, zoom, focus, etc.).
+3. Preview the cinematic walkthrough.
+4. Start video recording (using an external tool or following provided instructions).
 
 ## Customization
 
-- Modify the `tailwind.config.js` file to customize Tailwind CSS settings.
-- Update the `manifest.json` file in the `public` directory to change extension metadata and permissions.
+- Edit `tailwind.config.js` to customize styles.
+- Update `manifest.json` in `public/` to change extension metadata and permissions.
 
 ## License
 
-This project is licensed under the MIT License. See the LICENSE file for more details.
+This project is licensed under the MIT License. See the LICENSE file for details.
