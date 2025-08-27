@@ -1,6 +1,6 @@
 
 import React from 'react';
-import ReactDOM from 'react-dom';
+import ReactDOM from 'react-dom/client';
 import { smoothVerticalScroll, zoomInOnElement, zoomOutFromElement } from '../utils';
 
 
@@ -154,7 +154,7 @@ root.id = 'webcinema-content-root';
 document.body.appendChild(root);
 
 
-ReactDOM.render(<App />, root);
+ReactDOM.createRoot(root).render(<App />);
 
 // Listen for scenario preview messages from the popup
 type Shot = {
