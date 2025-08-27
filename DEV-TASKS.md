@@ -4,19 +4,18 @@ This document lists all development tasks required for the WebCinema extension, 
 
 ## Legend
 - [ ] To Do
-- [~] In Progress
 - [x] Done
 
 ---
 
 ## 1. Project Setup
-- [ ] Initialize project structure and repository
-- [ ] Configure Webpack, TypeScript, TailwindCSS
-- [ ] Set up basic extension manifest and permissions
+- [x] Initialize project structure and repository
+- [x] Configure Webpack, TypeScript, TailwindCSS
+- [x] Set up basic extension manifest and permissions
 
 ## 2. Core Extension Architecture
-- [ ] Implement background script for extension lifecycle
-- [ ] Implement content script injection
+- [x] Implement background script for extension lifecycle
+- [x] Implement content script injection
 - [ ] Set up popup UI with React
 
 ## 3. Cinematic Navigation (MVP)
